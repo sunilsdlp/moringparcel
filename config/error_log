@@ -1,0 +1,20 @@
+[08-May-2024 16:51:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home3/sadulpur/admin.morningparcel.in/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home3/sadulpur/admin.morningparcel.in/config/database.php on line 18
+[08-Jul-2024 17:55:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home3/sadulpur/admin.morningparcel.in/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home3/sadulpur/admin.morningparcel.in/config/database.php on line 18
+[07-Sep-2024 18:27:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home3/sadulpur/admin.morningparcel.in/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home3/sadulpur/admin.morningparcel.in/config/database.php on line 18
+[07-Jan-2025 18:36:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home3/sadulpur/admin.morningparcel.in/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home3/sadulpur/admin.morningparcel.in/config/database.php on line 18
+[01-Mar-2025 21:50:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home3/sadulpur/admin.morningparcel.in/config/cache.php:21
+Stack trace:
+#0 {main}
+  thrown in /home3/sadulpur/admin.morningparcel.in/config/cache.php on line 21
